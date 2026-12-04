@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
+<title id="title">A simple floor plan for application code</title><desc id="desc">A dashboard page calls a data function, while application code uses a shared Prisma client.</desc>
+<rect width="960" height="220" rx="16" fill="#edf5f2"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#163e36">
+<text x="480" y="37" font-size="23" font-weight="bold">A floor plan for application code</text>
+<g fill="#fff" stroke="#518578" stroke-width="2"><rect x="55" y="64" width="230" height="52" rx="8"/><rect x="375" y="64" width="230" height="52" rx="8"/><rect x="55" y="144" width="230" height="52" rx="8"/><rect x="375" y="144" width="230" height="52" rx="8"/></g>
+<g font-size="18"><text x="170" y="96">Dashboard page</text><text x="490" y="96">Dashboard data function</text><text x="170" y="176">Application code</text><text x="490" y="176">Shared Prisma client</text></g>
+<g stroke="#518578" stroke-width="3" fill="none"><path d="M285 90h80m-10-7 10 7-10 7"/><path d="M285 170h80m-10-7 10 7-10 7"/></g>
+<text x="770" y="104" font-size="17">Separate responsibilities</text><text x="770" y="126" font-size="17">and reuse resources</text>
+</g></svg>

@@ -114,15 +114,19 @@ layout: home
     {% if site.data.bio.work %}
     <div class="row pt-4 align-items-start">
       <div class="col-lg-3">
-        <h1 class="display-6 text-start m-0">Work</h1>
+        <h1 class="display-6 text-start m-0">Experience</h1>
       </div>
       <div class="col-lg-9">
         {% for entry in site.data.bio.work %}
           <div class="row mb-3">
             <div class="col-9">
               <p class="mb-0"><b>{{ entry.position }}, {{ entry.company }}</b></p>
-              <p class="mb-0"><a href="{{ entry.website }}">{{ entry.website | remove: "http://" | remove: "https://" }}</a></p>
-              <p class="mb-0">{{ entry.summary }}</p>
+              {% if entry.website and entry.website != "" %}
+                <p class="mb-0"><a href="{{ entry.website }}">{{ entry.website | remove: "http://" | remove: "https://" }}</a></p>
+              {% endif %}
+              {% if entry.summary %}
+                <p class="mb-0">{{ entry.summary }}</p>
+              {% endif %}
               {% if entry.highlights %}
                 <ul>
                   {% for highlight in entry.highlights %}
@@ -134,14 +138,14 @@ layout: home
             <div class="col-3">
               <p class="m-0 text-end">
                 {% if entry.startDate %}
-                  {{ entry.startDate | slice: 0,4 }}
+                  {{ entry.startDate | date: "%b %Y" }}
                 {% endif %}
                 {% if entry.startDate and entry.startDate != '' and entry.endDate and entry.endDate != '' %}
                 -
                 {% endif %}
                 {% if entry.endDate %}
                 {% if entry.endDate != "Present" %}
-                  {{ entry.endDate | slice: 0,4 }}
+                  {{ entry.endDate | date: "%b %Y" }}
                 {% else %}
                   {{ entry.endDate }}
                 {% endif %}
@@ -164,8 +168,12 @@ layout: home
           <div class="row mb-3">
             <div class="col-9">
               <p class="mb-0"><b>{{ entry.position }}{% if entry.organization %}, {{ entry.organization }}{% endif %}</b></p>
-              <p class="mb-0"><a href="{{ entry.website }}">{{ entry.website | remove: "http://" | remove: "https://" }}</a></p>
-              <p class="mb-0">{{ entry.summary }}</p>
+              {% if entry.website and entry.website != "" %}
+                <p class="mb-0"><a href="{{ entry.website }}">{{ entry.website | remove: "http://" | remove: "https://" }}</a></p>
+              {% endif %}
+              {% if entry.summary %}
+                <p class="mb-0">{{ entry.summary }}</p>
+              {% endif %}
               {% if entry.highlights %}
                 <ul>
                 {% for highlight in entry.highlights %}
@@ -177,14 +185,14 @@ layout: home
             <div class="col-3">
               <p class="m-0 text-end">
                 {% if entry.startDate %}
-                  {{ entry.startDate | slice: 0,4 }}
+                  {{ entry.startDate | date: "%b %Y" }}
                 {% endif %}
                 {% if entry.startDate and entry.startDate != '' and entry.endDate and entry.endDate != '' %}
                 -
                 {% endif %}
                 {% if entry.endDate %}
                   {% if entry.endDate != "Present" %}
-                    {{ entry.endDate | slice: 0,4 }}
+                    {{ entry.endDate | date: "%b %Y" }}
                   {% else %}
                     {{ entry.endDate }}
                   {% endif %}
@@ -208,7 +216,7 @@ layout: home
         <div class="row mb-3">
           <div class="col-9">
             <p class="mb-0">
-              <b>{{ entry.title }}</b>, {{ entry.awarder }}
+              <b>{{ entry.title | escape }}</b>{% if entry.awarder and entry.awarder != '' %}, {{ entry.awarder }}{% endif %}
             </p>
             <p class="mb-0">{{ entry.summary }}</p>
           </div>

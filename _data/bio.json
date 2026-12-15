@@ -7,30 +7,208 @@
     "phone": "",
     "website": "",
     "summary": "I am studying for a B.S. in Computer Engineering at the University of Hawaiʻi at Mānoa and expect to graduate in Spring 2027.",
-    "location": { "address": "", "postalCode": "", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Honolulu",
+      "countryCode": "USA",
+      "region": "Hawaii"
+    },
     "profiles": [
-      { "network": "github", "username": "haoshenz", "url": "https://github.com/haoshenz" }
+      {
+        "network": "github",
+        "username": "haoshenz",
+        "url": "https://github.com/haoshenz"
+      }
     ]
   },
   "interests": [
-    { "name": "Automation" },
-    { "name": "Robotics" },
-    { "name": "Reading manga and novels" },
-    { "name": "Badminton" }
+    {
+      "name": "Autonomous robotics"
+    },
+    {
+      "name": "Computer vision"
+    },
+    {
+      "name": "Guidance, navigation, and control"
+    },
+    {
+      "name": "Embedded systems"
+    }
   ],
-  "skills": [],
+  "skills": [
+    {
+      "name": "Programming",
+      "keywords": [
+        "C",
+        "C++",
+        "Python",
+        "TypeScript/JavaScript",
+        "MATLAB",
+        "Bash"
+      ]
+    },
+    {
+      "name": "Robotics and Autonomy",
+      "keywords": [
+        "ROS 2",
+        "ros2_control",
+        "Nav2",
+        "robot_localization",
+        "Extended Kalman Filters (EKF)",
+        "micro-ROS"
+      ]
+    },
+    {
+      "name": "Computer Vision and Machine Learning",
+      "keywords": [
+        "OpenCV",
+        "PyTorch",
+        "YOLO"
+      ]
+    },
+    {
+      "name": "Development Tools",
+      "keywords": [
+        "Git",
+        "GitHub",
+        "Linux",
+        "Ubuntu",
+        "CMake"
+      ]
+    },
+    {
+      "name": "Embedded and Robotics Systems",
+      "keywords": [
+        "Arduino",
+        "Raspberry Pi",
+        "NVIDIA Jetson",
+        "ODrive",
+        "RoboClaw",
+        "SPI",
+        "I²C"
+      ]
+    },
+    {
+      "name": "Sensors and Lab Equipment",
+      "keywords": [
+        "ZED 2i",
+        "oscilloscopes",
+        "digital multimeters",
+        "bench power supplies"
+      ]
+    },
+    {
+      "name": "Fabrication and Integration",
+      "keywords": [
+        "Soldering",
+        "crimping",
+        "electrical wiring",
+        "hardware integration"
+      ]
+    }
+  ],
   "education": [
     {
       "institution": "University of Hawaiʻi at Mānoa, Honolulu, HI",
-      "area": "Computer Engineering (expected Spring 2027)",
+      "area": "Computer Engineering (expected May 2027)",
       "studyType": "B.S.",
       "startDate": "",
       "endDate": "2027",
       "courses": []
+    },
+    {
+      "institution": "President William McKinley High School",
+      "area": "Honors",
+      "studyType": "High School Diploma",
+      "endDate": "2023"
     }
   ],
-  "work": [],
-  "volunteer": [],
-  "awards": [],
-  "references": []
+  "work": [
+    {
+      "company": "University of Hawaiʻi at Mānoa",
+      "position": "Undergraduate Research Opportunities Program (UROP) Research Collaborator",
+      "startDate": "2026-09-01",
+      "endDate": "Present",
+      "summary": "Reducing Data Center Water Demand Through On-site Wastewater Recovery",
+      "highlights": [
+        "Lead controls and automation for a prototype designed to treat and reuse wastewater from data center cooling.",
+        "Develop data acquisition and automated controls for pH sensors, flow meters, motor controllers, and pumps. Integrate computer vision to detect titration endpoints.",
+        "Contributed to the proposal’s automation methodology and helped edit the application."
+      ]
+    },
+    {
+      "company": "Team RoSE",
+      "position": "GNC Payload Software Lead",
+      "startDate": "2025-08-01",
+      "endDate": "Present",
+      "highlights": [
+        "Led a three-member payload software team and developed the ROS 2 and micro-ROS control stack for a rover that placed 27th out of 116 teams at the 2026 University Rover Challenge World Finals.",
+        "Built Arduino GIGA firmware with a state machine and 500 ms watchdog to control motors and servos and read a temperature and moisture sensor.",
+        "Built an OpenCV pipeline that combined assay color changes, turbidity, and live sensor data in a real-time operator display.",
+        "Designed payload wiring and power distribution, integrated multi-camera GStreamer streaming, and troubleshot electrical connections."
+      ]
+    },
+    {
+      "company": "Team RoSE",
+      "position": "GNC Payload Software Member",
+      "startDate": "2024-09-01",
+      "endDate": "2025-08-01",
+      "highlights": [
+        "Built a custom serial protocol linking ROS 2 to the payload Arduino for a rover that placed 24th out of 38 teams at the 2025 University Rover Challenge Finals.",
+        "Diagnosed communication failures across software, firmware, and hardware and developed joystick control for six payload subsystems."
+      ]
+    },
+    {
+      "company": "Information Technology Services, University of Hawaiʻi System",
+      "position": "Student Administrative Assistant",
+      "startDate": "2026-02-01",
+      "endDate": "Present",
+      "highlights": [
+        "Staff the front desk and direct students, faculty, staff, and vendors to the appropriate office.",
+        "Track approximately 20–30 packages and mail items per week in Excel and Google Sheets and manage room access, equipment checkout, and inventory."
+      ]
+    },
+    {
+      "company": "Information Technology Services, University of Hawaiʻi System",
+      "position": "Information Technology Student Assistant",
+      "startDate": "2023-10-01",
+      "endDate": "2026-02-01",
+      "highlights": [
+        "Resolved approximately 10–20 help desk requests per week, covering Windows and macOS hardware and software, printers, connectivity, and account access.",
+        "Imaged workstations, replaced hardware components, and documented support tickets."
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "IEEE Robotics and Automation Society Student Branch Chapter, UH Mānoa",
+      "position": "Treasurer",
+      "startDate": "2026-07-01",
+      "endDate": "Present",
+      "highlights": [
+        "Track budgets, expenses, and reimbursements for a chapter of approximately 15–20 members and helped establish its credit union account."
+      ]
+    },
+    {
+      "organization": "Hui Hawaiʻi Undergraduate Initiative",
+      "position": "Treasurer",
+      "startDate": "2023-08-01",
+      "endDate": "2024-05-01",
+      "highlights": [
+        "Maintained financial records for a roughly 40-member organization, processed over $500 in transactions and reimbursements, and presented financial updates to officers."
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Steven & Lois Mihaylo Family Foundation Scholarship",
+      "date": "2023"
+    }
+  ],
+  "references": [
+    {
+      "name": "References will be provided upon request."
+    }
+  ]
 }
